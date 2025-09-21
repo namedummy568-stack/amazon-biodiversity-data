@@ -1,0 +1,19 @@
+name: Species Identification Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  process-audio-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Simulate data processing
+        run: |
+          echo "Processing bird song recordings..."
+          # Simulate a failure for demonstration purposes
+          exit 1
